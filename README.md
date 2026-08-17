@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BookLeaf Author Support & Communication Portal
 
 A full-stack web app for BookLeaf Publishing's author support workflow — authors raise
@@ -331,3 +332,6 @@ and a dead-letter path instead of a single inline timeout; add file storage; add
 and search; add structured audit logs on every admin override (useful both operationally and
 for evaluating AI classification accuracy over time); and add proper monitoring on AI latency/
 failure rate so degraded-mode ("AI unavailable") frequency is visible, not just handled silently.
+=======
+# BookLeaf
+>>>>>>> 3e7cb1235f6c3a02527d720407622a8fa421145d
